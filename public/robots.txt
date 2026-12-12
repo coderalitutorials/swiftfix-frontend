@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://urbanshieldpestcontrol.uk/sitemap.xml
+Sitemap: https://swiftfixpestcontrol.uk/sitemap.xml
